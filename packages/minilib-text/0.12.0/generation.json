@@ -1,1 +1,1 @@
-{"tag":"0.12.0","compiler":"fix 1.7.0 (f0d1ab1)","date":"2026-12-22","modules":["Minilib.Text.Locale","Minilib.Text.SimpleParser","Minilib.Text.Unicode","Minilib.Text.WParser","Minilib.Text.WideChar"]}
+{"tag":"0.12.0","compiler":"fix 1.7.0 (1dbbca3)","date":"2026-12-23","modules":["Minilib.Text.Locale","Minilib.Text.SimpleParser","Minilib.Text.Unicode","Minilib.Text.WParser","Minilib.Text.WideChar"]}
