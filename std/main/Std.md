@@ -1,6 +1,6 @@
 # Std
 
-Defined in std-doc@1.7.2
+Defined in std-doc@1.7.3
 
 Module `Std` provides basic types, traits and values.
 
@@ -614,7 +614,7 @@ Reverse an array.
 
 ##### Parameters
 
-- `array` - The array to be reversed.
+- `arr`: The array to be reversed.
 
 #### search_partition_point
 
@@ -705,8 +705,9 @@ Implemented by merge sort, which allocates an array as large as the one being so
 
 ##### Parameters
 
-* `less_than` - The comparator function.
-* `array` - The array to be sorted.
+- `less_than`: A function that takes two elements and returns true if the first is
+  less than the second.
+- `arr`: An array of elements to be sorted.
 
 ##### Examples
 
