@@ -1,1 +1,1 @@
-{"tag":"0.4.2","compiler":"fix 1.7.3 (20f72ac)","date":"2027-01-01","modules":["Cairo","Cairo.ImageSurface","Cairo.XlibSurface"]}
+{"tag":"0.4.2","compiler":"fix 1.7.3 (084d6a8)","date":"2027-01-02","modules":["Cairo","Cairo.ImageSurface","Cairo.XlibSurface"]}
